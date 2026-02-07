@@ -1,0 +1,130 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  background: #2c3e50;
+  color: rgb(252, 248, 248);
+  padding: 18px;
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* Section */
+.section {
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Table */
+table {
+  border-collapse: collapse;
+  width: 90%;
+  background: rgb(28, 12, 12);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+th {
+  background: #3498db;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+  background: #031123;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+}
+
+/* Popup Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Popup Box */
+.popup {
+  width: 420px;
+  background: rgb(204, 18, 18);
+  border-radius: 8px;
+  overflow: hidden;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.popupHeader {
+  background: #3498db;
+  padding: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.popupHeader button {
+  background: rgba(149, 4, 4, 0.646);
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.popupSection {
+  padding: 18px;
+}
+
+.popupSection p {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 6px;
+}
+
+.popupSection span:first-child {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.popupFooter {
+  height: 10px;
+}
+
+@keyframes fadeIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
